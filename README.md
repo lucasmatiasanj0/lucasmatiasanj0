@@ -2,7 +2,7 @@
 
 Software engineer in Coimbra, Portugal. I build backend-heavy web products in **TypeScript** and AI features that actually answer questions: **RAG**, **text-to-SQL** and agents.
 
-- 🎓 MSc in Software Engineering and Information Systems, University of Coimbra
+- 🎓 MSc in Software Engineering, University of Coimbra
 - 💼 ~2 years shipping TypeScript services at Sumcap (pett.ai): concurrent transaction processing, Redis caching, Google Cloud
 - 🤖 Master's thesis at Sonae MC: a GPT-4o assistant combining RAG and text-to-SQL for enterprise architecture questions
 - 🏆 Hackathons: best NEAR project and 2nd best DeFi project at Activate x Wormhole Miami 2022 (Swap3), 2nd place at Shift APPens 2024 (CheckMate)
